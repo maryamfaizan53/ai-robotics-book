@@ -1,55 +1,69 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!--
+Sync Impact Report:
+Version change: 0.0.0 → 0.1.0
+Modified principles:
+  - PROJECT_NAME: "[PROJECT_NAME]" → "Physical AI & Humanoid Robotics Textbook"
+  - PRINCIPLE_1_NAME: "[PRINCIPLE_1_NAME]" → "Modularity and Reusability"
+  - PRINCIPLE_2_NAME: "[PRINCIPLE_2_NAME]" → "Clarity and Accessibility"
+  - PRINCIPLE_3_NAME: "[PRINCIPLE_3_NAME]" → "Accuracy and Verifiability"
+  - PRINCIPLE_4_NAME: "[PRINCIPLE_4_NAME]" → "Practicality and Application"
+  - PRINCIPLE_5_NAME: "[PRINCIPLE_5_NAME]" → "Consistency and Style"
+  - PRINCIPLE_6_NAME: "[PRINCIPLE_6_NAME]" → "Review and Iteration"
+  - SECTION_2_NAME: "[SECTION_2_NAME]" → "Technology Stack Requirements"
+  - SECTION_3_NAME: "[SECTION_3_NAME]" → "Content Creation Workflow"
+  - GOVERNANCE_RULES: "[GOVERNANCE_RULES]" → "This Constitution serves as the foundational guiding document for the project. Amendments require a documented proposal, review, and approval process. All contributions MUST comply with the principles outlined herein."
+Added sections: None
+Removed sections: None
+Templates requiring updates:
+  - .specify/templates/plan-template.md: ✅ updated
+  - .specify/templates/spec-template.md: ✅ updated
+  - .specify/templates/tasks-template.md: ✅ updated
+  - .specify/templates/commands/sp.adr.md: ✅ updated
+  - .specify/templates/commands/sp.checklist.md: ✅ updated
+  - .specify/templates/commands/sp.analyze.md: ✅ updated
+  - .specify/templates/commands/sp.constitution.md: ✅ updated
+  - .specify/templates/commands/sp.clarify.md: ✅ updated
+  - .specify/templates/commands/sp.git.commit_pr.md: ✅ updated
+  - .specify/templates/commands/sp.implement.md: ✅ updated
+  - .specify/templates/commands/sp.tasks.md: ✅ updated
+  - .specify/templates/commands/sp.specify.md: ✅ updated
+  - .specify/templates/commands/sp.plan.md: ✅ updated
+  - .specify/templates/commands/sp.phr.md: ✅ updated
+Follow-up TODOs:
+  - TODO(RATIFICATION_DATE): Original adoption date is unknown. Needs to be determined.
+-->
+# Physical AI & Humanoid Robotics Textbook — Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### Modularity and Reusability
+Content and code components MUST be modular, self-contained, and reusable across different sections or contexts of the textbook. Each component SHOULD have a clear, single purpose.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### Clarity and Accessibility
+All explanations, code examples, and diagrams MUST be clear, concise, and accessible to the target audience, considering varying levels of prior knowledge. Complex topics SHOULD be broken down into understandable segments.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### Accuracy and Verifiability
+All technical information, facts, and code examples MUST be accurate and verifiable against authoritative sources (e.g., official ROS 2 documentation, academic papers). Factual claims SHOULD be supported by evidence or references.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### Practicality and Application
+Content SHOULD emphasize practical applications and real-world examples, especially for ROS 2, Isaac Sim, and Humanoid Robotics topics. Code examples MUST be functional and directly runnable where applicable.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### Consistency and Style
+Maintain consistent terminology, formatting, and stylistic conventions throughout the textbook. Adhere to a defined style guide for code, prose, and diagrams.
 
-### [PRINCIPLE_6_NAME]
+### Review and Iteration
+Content creation MUST involve a rigorous review process, including technical accuracy checks, pedagogical effectiveness, and adherence to editorial standards. The textbook SHOULD be designed for iterative improvement based on feedback.
 
+## Technology Stack Requirements
 
-[PRINCIPLE__DESCRIPTION]
+All ROS 2 examples and discussions MUST be compatible with ROS 2 Humble. Isaac Sim content SHOULD specify the required version and any relevant dependencies. Python code MUST adhere to strict typing guidelines.
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+## Content Creation Workflow
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
-
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
-
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+New content creation MUST follow a spec-driven approach, starting with a clear specification (spec.md), an architectural plan (plan.md), and a task breakdown (tasks.md). All content contributions MUST be peer-reviewed.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+This Constitution serves as the foundational guiding document for the project. Amendments require a documented proposal, review, and approval process. All contributions MUST comply with the principles outlined herein.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 0.1.0 | **Ratified**: TODO(RATIFICATION_DATE): Original adoption date is unknown. Needs to be determined. | **Last Amended**: 2025-11-28
